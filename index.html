@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Precision Stopwatch</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="title">Precision Stopwatch</div>
+    <div class="time" id="time">00:00:00</div>
+    <div class="milliseconds" id="milliseconds">000</div>
+
+    <div class="controls">
+      <button class="start" onclick="startStopwatch()">Start</button>
+      <button class="pause" onclick="pauseStopwatch()">Pause</button>
+      <button class="reset" onclick="resetStopwatch()">Reset</button>
+      <button class="lap" onclick="recordLap()">Lap</button>
+    </div>
+
+    <div class="laps">
+      <h3>Lap History</h3>
+      <div id="lapList" class="empty">No laps recorded</div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
